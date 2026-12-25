@@ -1,0 +1,19 @@
+% Paste this whole file into main.tex on overleaf.com and press Recompile.
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc} % keeps letters like ş, ğ, é intact when text is copied from the PDF
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[top=14mm,bottom=14mm,left=16mm,right=16mm]{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\renewcommand{\familydefault}{\sfdefault}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlist[itemize]{leftmargin=14pt,topsep=1pt,itemsep=1pt,parsep=0pt}
+\newcommand{\cvname}[1]{{\LARGE\bfseries #1}\par}
+\newcommand{\cvsection}[1]{\par\vspace{8pt}{\large\bfseries #1}\par\vspace{-5pt}\hrulefill\par}
+\newcommand{\cventry}[2]{\par\vspace{4pt}\textbf{#1}\hfill #2\par}
+\begin{document}
+%%BODY%%
+\end{document}

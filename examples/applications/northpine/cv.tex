@@ -1,0 +1,49 @@
+% Paste this whole file into main.tex on overleaf.com and press Recompile.
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc} % keeps letters like ş, ğ, é intact when text is copied from the PDF
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[top=14mm,bottom=14mm,left=16mm,right=16mm]{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\renewcommand{\familydefault}{\sfdefault}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlist[itemize]{leftmargin=14pt,topsep=1pt,itemsep=1pt,parsep=0pt}
+\newcommand{\cvname}[1]{{\LARGE\bfseries #1}\par}
+\newcommand{\cvsection}[1]{\par\vspace{8pt}{\large\bfseries #1}\par\vspace{-5pt}\hrulefill\par}
+\newcommand{\cventry}[2]{\par\vspace{4pt}\textbf{#1}\hfill #2\par}
+\begin{document}
+\cvname{Defne Örnek}
+Istanbul, Turkey · \href{mailto:defne@example.com}{defne@example.com} · \href{https://example.com/defne}{example.com/defne}\par
+\cvsection{Summary}
+Backend developer with two years of experience building REST APIs and background jobs in Python, Django and PostgreSQL.\par
+\cvsection{Experience}
+\cventry{Backend Developer, Lale Yazılım}{June 2024 - present}
+\begin{itemize}
+\item Build and maintain REST APIs in Python and Django for a booking product used by 40 clinics.
+\item Cut nightly report generation from 50 minutes to 6 by moving it from a cron script to Celery jobs with Redis.
+\item Wrote the Dockerfile for the report worker; the team's local development setup runs on Docker.
+\item Write automated tests with pytest and review pull requests in a team of 4.
+\item Answer technical questions from the support team twice a week.
+\end{itemize}
+\cventry{Intern, Lale Yazılım}{July 2023 - September 2023}
+\begin{itemize}
+\item Fixed bugs in the Django admin panel.
+\end{itemize}
+\cvsection{Projects}
+\cventry{Bus Stop Finder}{2023}
+\begin{itemize}
+\item Web app that shows the nearest bus stops on a map, built with FastAPI and React.
+\item Stores stop locations in PostgreSQL.
+\end{itemize}
+\cvsection{Education}
+\cventry{BSc Computer Engineering, Örnek University}{2019 - 2024}
+\cvsection{Skills}
+Backend: Python, Django, FastAPI, Celery, REST APIs\par
+Data: PostgreSQL, SQL, Redis\par
+Tools: Docker, pytest, Git\par
+Also: JavaScript, React\par
+Spoken: Turkish (native), English (B2)\par
+\end{document}

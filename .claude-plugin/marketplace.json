@@ -1,0 +1,18 @@
+{
+  "name": "honest-cv",
+  "owner": {
+    "name": "Seray Fırıncıoğulları",
+    "url": "https://github.com/serayfirinciogullari"
+  },
+  "metadata": {
+    "description": "Tailor your CV to a job posting without inventing anything."
+  },
+  "plugins": [
+    {
+      "name": "honest-cv",
+      "source": "./plugins/honest-cv",
+      "description": "Tailor your CV to a job posting: gap report first, then a rewritten copy, then a check that flags every number, skill, name and link that isn't in your own files. Also suggests projects that would close the gaps.",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+# your own CV data, if you use the plugin inside this folder
+/cv/

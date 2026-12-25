@@ -1,0 +1,14 @@
+{
+  "name": "honest-cv",
+  "version": "1.0.0",
+  "description": "Tailor your CV to a job posting: gap report first, then a rewritten copy, then a check that flags every number, skill, name and link that isn't in your own files. Also suggests projects that would close the gaps.",
+  "author": {
+    "name": "Seray Fırıncıoğulları",
+    "url": "https://github.com/serayfirinciogullari"
+  },
+  "homepage": "https://github.com/serayfirinciogullari/honest-cv",
+  "repository": "https://github.com/serayfirinciogullari/honest-cv",
+  "license": "MIT",
+  "keywords": ["cv", "resume", "job-application", "career"],
+  "skills": "./skills/"
+}
