@@ -1,6 +1,6 @@
 # honest-cv
 
-**CV'ni iş ilanına göre düzenler, ama yapay zekânın bir şey uydurmasına izin vermez.**
+**CV'ni iş ilanına göre düzenler, ama yapay zekânın bir şey uydurmasına izin vermez. Sonunda ATS uyumlu bir Word ya da PDF dosyası verir.**
 
 Bir yapay zekâdan CV'ni ilana uyarlamasını istersen, hiç kullanmadığın bir aracı ya da kimsenin ölçmediği bir "%40 iyileştirme"yi rahatça ekleyebilir. Bu Claude Code eklentisi senin gerçek CV'nden yola çıkar, eksikleri kendi doldurmak yerine sana sorar. Sonunda da bir script çalıştırıp senin dosyalarında geçmeyen her sayıyı, beceriyi, ismi ve linki işaretler.
 
@@ -18,7 +18,7 @@ Her başvuru için bir klasör:
 - **Seni öne çıkaracak proje fikirleri**: bu eksikleri kapatacak iki üç proje. Şirketin kendi işine benzer ve daha önce yaptıklarından yola çıkar. Her birinde göstermeye değer en küçük hâli ve bugün atacağın ilk adım yazar. Yapmadan CV'ne girmezler. ([örnek](examples/applications/northpine/project_ideas.md))
 - **İlana göre düzenlenmiş CV**: en ilgili işler önde, ilanın dilinde, tek sayfa. Asıl CV'ne dokunmaz.
 - **Doğruluk denetimi**: yeni CV'de olup senin dosyalarında karşılığı olmayan her şeyin listesi. İlandan gelenleri ayrıca işaretler, çünkü doğru olduğu için değil, ilandan kopyalandığı için yazılmış olabilirler.
-- **Hazır dosya**: "Word mü, PDF mi?" diye sorar ve onu verir. Tek sütun, gerçek metin, çalışan linkler. Bilgisayarın PDF yapamıyorsa nedenini söyler ve Overleaf'te nasıl yapacağını adım adım anlatır.
+- **Hazır, ATS uyumlu dosya**: "Word mü, PDF mi?" diye sorar ve onu verir. Tek sütun, standart bölüm başlıkları, sırayla okunabilen gerçek metin; tablo, resim ve ikon yok. Böylece şirketlerin CV okumak için kullandığı başvuru takip sistemleri (ATS) dosyayı okuyabilir. Bilgisayarın PDF yapamıyorsa nedenini söyler ve Overleaf'te nasıl yapacağını adım adım anlatır.
 
 Cevaplarını hatırlar. Docker kullandığını ve nerede kullandığını söylersen kanıtıyla birlikte kaydeder. Kubernetes'i hiç kullanmadığını söylersen bir daha sormaz, denetim de Kubernetes'in sonraki CV'lerine girmesini engeller.
 
@@ -48,6 +48,10 @@ Denetimi tek başına, başka bir araçla yazılmış bir CV için de çalışt�
 ```
 python check_claims.py --cv yeni_cv.docx --facts gercek_cvm.pdf --posting ilan.txt
 ```
+
+## ATS uyumlu, ama ATS garantisi değil
+
+Sayfa düzeni bu sistemlerin kolay okuyacağı şekilde hazırlanır. CV'de ilanın kendi terimleri de, senin için doğru oldukları yerde kullanılır. Ama her şirketin sistemi ve ayarları farklıdır, o yüzden hiçbir araç geçeceğine söz veremez. Bu araç arkasında duramayacağın anahtar kelimeler eklemez, dosyaya gizli metin koymaz.
 
 ## Denetimin yapamadıkları
 

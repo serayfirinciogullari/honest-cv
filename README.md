@@ -1,6 +1,6 @@
 # honest-cv
 
-**Tailor your CV to a job posting without letting the AI make things up.**
+**Tailor your CV to a job posting without letting the AI make things up. You get an ATS-friendly Word or PDF file.**
 
 Ask an AI to adapt your CV and it will happily give you a tool you've never used or a "40% improvement" nobody measured. This Claude Code plugin works from your real CV, asks you about the gaps instead of filling them in, and then runs a script that flags every number, skill, name and link that isn't in your own files.
 
@@ -18,7 +18,7 @@ For each job, a folder with:
 - **Project ideas that would make you stand out**: two or three things to build that close those gaps, similar to the company's own work and starting from what you've already made. Each comes with the smallest version worth showing and a first step for today. They stay off your CV until you've built them. ([example](examples/applications/northpine/project_ideas.md))
 - **A tailored CV**: the most relevant work first, in the language of the posting, on one page. Your original is never edited.
 - **A claims check**: a list of anything in the new CV that your files don't back up. Claims that came from the posting are marked, because the wording may have been copied rather than true.
-- **A finished file**: it asks "Word or PDF?" and gives you that. One column, real text, working links. If your computer can't make a PDF, it says why and walks you through doing it on Overleaf.
+- **A finished, ATS-friendly file**: it asks "Word or PDF?" and gives you that. One column, standard section headings, real text that can be selected and read in order, no tables, images or icons, so applicant tracking systems (the software companies use to read CVs) can parse it. If your computer can't make a PDF, it says why and walks you through doing it on Overleaf.
 
 It remembers your answers. Say you've used Docker, and where, and it's saved with that evidence. Say you've never used Kubernetes, and it won't ask again, and the check stops Kubernetes from appearing on any later CV.
 
@@ -48,6 +48,10 @@ You can also run the check on its own, on a CV written by any tool:
 ```
 python check_claims.py --cv tailored.docx --facts my_real_cv.pdf --posting job.txt
 ```
+
+## ATS-friendly, not ATS-guaranteed
+
+The layout is built to be easy for these systems to read, and the CV uses the posting's own terms where they're true for you. But every company's system and settings are different, so no tool can promise you'll pass one. This one won't add keywords you can't back up, and it won't hide text in the file.
 
 ## What the check can't do
 

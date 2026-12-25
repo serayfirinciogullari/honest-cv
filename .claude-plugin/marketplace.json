@@ -11,7 +11,7 @@
     {
       "name": "honest-cv",
       "source": "./plugins/honest-cv",
-      "description": "Tailor your CV to a job posting: gap report first, then a rewritten copy, then a check that flags every number, skill, name and link that isn't in your own files. Also suggests projects that would close the gaps.",
+      "description": "Tailor your CV to a job posting: gap report first, then a rewritten copy, then a check that flags every number, skill, name and link that isn't in your own files. Gives you an ATS-friendly Word or PDF, and suggests projects that would close the gaps.",
       "category": "productivity"
     }
   ]
